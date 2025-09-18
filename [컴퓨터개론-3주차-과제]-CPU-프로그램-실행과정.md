@@ -4,14 +4,14 @@
 # Register
 * Register: CPU에 있어 꼭 필요한 고속처리장치
 * 구성요소
-  + 프로그램 카운터
+  + Program Counter Register(PCR)/프로그램 카운터
 
 
 
   + 메모리 주소
 
 
-  + 메모리 버퍼  or 메모리 데이터
+  + Memory Buffer Register or Memory Data Register(MBR or MDR) /메모리 버퍼  or 메모리 데이터
 
 
   + 명령어 레지스터
@@ -28,13 +28,13 @@
 
 
 # 연산 과정
-1. 인출
+1. Fetch(인출)
 
 
-2. 해석
+2. Decode(해석)
 
 
-3. 실행
+3. Excution(실행)
 
 
 4. 결과
@@ -50,7 +50,7 @@ cpu의 실행과정을 이해하기 쉽게 먼저 알면 좋은 개념을 소개
 
 2) Memory account Register(메모리 주소 레지스터): 1)에서 주소를 확인 후 해당 메모리를 찾아 다음 레지스터로 옮겨주는 역할
 
-3) Memory Bufer Register(메모리 버퍼 레지스터): 2)로 인해 들어온 주소를 메모리를 일시적으로 저장하며 명령과 연산을 구분해주어 다음 레지스터로 넘기는 역할
+3) Memory Buffer Register(메모리 버퍼 레지스터): 2)로 인해 들어온 주소를 메모리를 일시적으로 저장하며 명령과 연산을 구분해주어 다음 레지스터로 넘기는 역할
 
 4) Instruction Register(명령어 레지스터): 3)으로 부터 넘겨받은 명령어를 일시적으로 보관 후 5)로 보내주는 역할
 
