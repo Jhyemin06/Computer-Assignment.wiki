@@ -1,4 +1,6 @@
 # 실습 결과
+> SQLite 공식 홈페이지 접속 후 Window 환경 맞춤 sqlite 파일 다운 후 실행
+
 ## sqlite3.exe 실행 화면
   + 실행 직후 화면에 ```Connected to a transient in-memory database.``` 메시지가 표시
 <img width="750" height="374" alt="sqlite3 exe_실행화면 결과" src="https://github.com/user-attachments/assets/0dcf994f-c686-4a95-a24f-c78a428d35e2" />
