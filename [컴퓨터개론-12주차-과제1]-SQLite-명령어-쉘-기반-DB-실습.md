@@ -1,6 +1,4 @@
-# 1. SQLite 명령어 쉘 기반 DB 실습
-
-## 실습 결과
+# 실습 결과
 * sqlite3.exe 실행 화면
 
 <img width="750" height="374" alt="sqlite3 exe_실행화면 결과" src="https://github.com/user-attachments/assets/0dcf994f-c686-4a95-a24f-c78a428d35e2" />
