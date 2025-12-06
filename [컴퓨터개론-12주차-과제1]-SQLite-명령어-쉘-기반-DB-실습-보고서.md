@@ -30,7 +30,7 @@ INSERT INTO department VALUES (3, '컴퓨터정보통신공학과', 120);``` 입
 
 ## .save 및 .open 실행 화면
   + 명령어: ```.save univ```, ```.open univ```, ```.tables```
-
+  + 결과: ```department``` 출력 확인
 <img width="898" height="732" alt="SAVE 및 OPEN 실행 화면" src="https://github.com/user-attachments/assets/3491d757-2156-4362-8008-8176f0364c9a" />
 
 ---
